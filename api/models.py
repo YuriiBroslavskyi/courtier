@@ -33,7 +33,7 @@ class CoachProfile(models.Model):
     bio = models.TextField()
     hourly_rate = models.DecimalField(max_digits=6, decimal_places=2)
     is_available = models.BooleanField(default=True)
-    pfp = models.ImageField(upload_to='coach_pfps/')
+    pfp = models.ImageField(upload_to='coaches_pfps/')
     sports = models.ManyToManyField(Sport)
 
 # Court Model
