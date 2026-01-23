@@ -27,7 +27,7 @@ class Sport(models.Model):
     def __str__(self):
         return self.name
 
-# Coach model | Many-to-one relation with User model
+# Coach model
 class CoachProfile(models.Model):
     user = models.OneToOneField(User, on_delete=models.CASCADE)
     bio = models.TextField()
